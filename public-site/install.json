@@ -1,0 +1,10 @@
+{
+  "$schema": "https://capsule-registry.pages.dev/schemas/install.v1.json",
+  "files": [
+    { "from": "src/index.html",       "to": "index.html" },
+    { "from": "src/assets/styles.css","to": "assets/styles.css" },
+    { "from": "src/assets/app.js",    "to": "assets/app.js" },
+    { "from": "src/robots.txt",       "to": "robots.txt" },
+    { "from": "src/sitemap.xml",      "to": "sitemap.xml" }
+  ]
+}

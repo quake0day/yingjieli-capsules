@@ -1,0 +1,12 @@
+{
+  "$schema": "https://capsule-registry.pages.dev/schemas/install.v1.json",
+  "files": [
+    { "from": "src/api/auth.js",   "to": "functions/api/auth.js" },
+    { "from": "src/_lib/auth.js",  "to": "functions/_lib/auth.js" }
+  ],
+  "env_required": [
+    "ADMIN_PASSWORD",
+    "SESSION_SECRET",
+    "YL_DATA"
+  ]
+}
